@@ -1,5 +1,5 @@
 export const site = {
-  name: "Nguyen Viet Tuyen's Lab",
+  name: "ASMAT Group",
   /** Temporary lab logo. Replace this file, or point to a new one, when the final logo is ready. */
   logo: 'images/brand/logo-placeholder.png',
   faculty: 'Faculty of Physics',
@@ -8,7 +8,7 @@ export const site = {
   address: '334 Nguyen Trai, Thanh Xuan, Hanoi, Vietnam',
   email: 'nguyenviettuyen@hus.edu.vn',
   statement:
-    'Advanced nanomaterial platforms for the detection of trace levels of environmental pollutants',
+    'Advanced Semiconductor Materials and Applied Technologies Research Group',
   mapEmbed:
     'https://maps-api-ssl.google.com/maps?hl=en-US&ll=20.99561,105.808235&output=embed&q=20.995872,105.807977&z=17',
   institutions: [
