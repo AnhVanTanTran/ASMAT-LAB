@@ -1,6 +1,5 @@
 export const site = {
-  name: "ASMAT Group",
-  /** Temporary lab logo. Replace this file, or point to a new one, when the final logo is ready. */
+  name: 'ASMAT Group',
   logo: 'images/brand/logo-placeholder.png',
   faculty: 'Faculty of Physics',
   university: 'VNU University of Science',
@@ -9,6 +8,8 @@ export const site = {
   email: 'nguyenviettuyen@hus.edu.vn',
   statement:
     'Advanced Semiconductor Materials and Applied Technologies Research Group',
+  tagline:
+    'From Fundamental Materials Science to Advanced Technologies',
   mapEmbed:
     'https://maps-api-ssl.google.com/maps?hl=en-US&ll=20.99561,105.808235&output=embed&q=20.995872,105.807977&z=17',
   institutions: [
