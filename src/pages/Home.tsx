@@ -68,10 +68,22 @@ export default function Home() {
     <>
       <section className="relative mx-auto max-w-[1222px]">
         <Hero />
-        <div className="bg-[#1a1a1a] px-6 py-5 text-white lg:absolute lg:left-[61px] lg:top-[116px] lg:w-[576px] lg:bg-[rgba(26,26,26,0.8)] lg:px-10 lg:py-[30px]">
-          <h1 className="text-[26px] font-light leading-[34px] lg:text-[28px] lg:leading-[36px]">{site.name}</h1>
-          <p className="mt-2 text-[15px] font-semibold leading-[22px]">{site.statement}</p>
-        </div>
+       <div className="bg-[#1a1a1a] px-6 py-5 text-white lg:absolute lg:left-[61px] lg:top-[96px] lg:w-[600px] lg:bg-[rgba(26,26,26,0.8)] lg:px-10 lg:py-[30px]">
+
+  <h1 className="text-[30px] font-light leading-[38px] lg:text-[36px] lg:leading-[44px]">
+    {site.name}
+  </h1>
+
+  <p className="mt-3 text-[15px] font-semibold leading-[24px] lg:text-[17px]">
+    {site.statement}
+  </p>
+
+  <div className="mt-4 h-[2px] w-16 bg-sky-400" />
+
+  <p className="mt-3 text-[13px] italic font-light leading-[22px] text-sky-200 lg:text-[15px]">
+    {site.tagline}
+  </p>
+</div>
       </section>
 
       <div className="wrap">
